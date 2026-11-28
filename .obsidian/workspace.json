@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "244323b307251a89",
+    "type": "split",
+    "children": [
+      {
+        "id": "8b533fe4964d0947",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "acc5f656ee523709",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4b97d865724eae90",
+    "type": "split",
+    "children": [
+      {
+        "id": "07fddcb1562e959d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3730fb676748592d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "9497ada48cf6fc14",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "68cc2d9bcc83bc17",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "fd35cb173fac38ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "f044280fc7e9db58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d2080734a23e5248",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "INDEX.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "28ce051018287f9a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "INDEX.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "a1c19248ffe080d0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "3b34a3132b3b805a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "9d923b94bf2c6910",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "INDEX.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "acc5f656ee523709",
+  "lastOpenFiles": [
+    "未命名.canvas",
+    "UPDATE_LOG.md",
+    "99_Archive/OLD_VERSIONS/2026-11-28_First-Round/09_Sources/ASSET_CATALOG.md",
+    "12_Sources/DEEPSEEK/DEEPSEEK_INTEGRATION_SUMMARY.md",
+    "00_Home/KNOWLEDGE_GRAPH.md",
+    "12_Sources/CODEX/ASSET_CATALOG.md",
+    "13_System/TEMPLATES/PERSONAL_EXPRESSION_TEMPLATE.md",
+    "13_System/TEMPLATES/LEARNING_TEMPLATE.md",
+    "13_System/TEMPLATES/TECHNOLOGY_TEMPLATE.md",
+    "13_System/TEMPLATES/PROJECT_TEMPLATE.md",
+    "13_System/MAINTENANCE_LOG.md",
+    "13_System/METADATA_SCHEMA.md",
+    "13_System/UPDATE_PROTOCOL.md",
+    "13_System/SYSTEM_RULES.md",
+    "12_Sources/PENDING_VERIFICATION/PENDING_VERIFICATION.md",
+    "12_Sources/CODEX/CODEX_FIRST_ROUND.md",
+    "12_Sources/SOURCE_INDEX.md",
+    "10_AI/AI_TOOLS/DSH_TOPIC_BRANCH.md",
+    "10_AI/AI_TOOLS_INDEX.md",
+    "10_AI/AI_WORKFLOWS.md",
+    "10_AI/AI_PREFERENCES.md",
+    "11_Ideas/IDEA_INDEX.md",
+    "05_Projects/COMPLETED_PROJECTS/README.md",
+    "05_Projects/PROJECT_RELATIONS.md",
+    "05_Projects/PROJECT_INDEX.md",
+    "04_Technology/TOOLS/GODOT.md",
+    "99_Archive/SUPERSEDED",
+    "99_Archive/OUTDATED",
+    "13_System/TEMPLATES",
+    "13_System",
+    "12_Sources/PENDING_VERIFICATION",
+    "12_Sources/DEEPSEEK",
+    "12_Sources/CODEX",
+    "12_Sources",
+    "11_Ideas/FUTURE_PROJECTS",
+    "11_Ideas/CREATIVE_NOTES"
+  ]
+}
