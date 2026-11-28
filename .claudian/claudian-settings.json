@@ -1,7 +1,7 @@
 {
   "userName": "Skyron",
-  "permissionMode": "auto",
-  "model": "haiku",
+  "permissionMode": "yolo",
+  "model": "deepseek:qwen-token-plan-cn/deepseek-v4.1-flash",
   "effortLevel": "high",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
@@ -38,7 +38,7 @@
     "claude": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "enabled": true,
+      "enabled": false,
       "outputStyle": null,
       "promptSuggestions": false,
       "discoveredOutputStyles": [
@@ -77,7 +77,7 @@
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
       "enabled": true,
-      "codeMode": false,
+      "codeMode": true,
       "presetPlugins": "",
       "cliPath": "",
       "cliPathsByHost": {},
@@ -208,14 +208,19 @@
       "selectedModels": []
     }
   },
-  "settingsProvider": "claude",
+  "settingsProvider": "deepseek",
   "lastSelectedChatModel": null,
   "inlineEditModel": null,
-  "savedProviderModel": {},
-  "savedProviderEffort": {},
+  "savedProviderModel": {
+    "deepseek": "deepseek:qwen-token-plan-cn/deepseek-v4.1-flash"
+  },
+  "savedProviderEffort": {
+    "deepseek": "high"
+  },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
-    "claude": "auto"
+    "claude": "auto",
+    "deepseek": "yolo"
   },
   "enableAutoScroll": true,
   "deferMathRenderingDuringStreaming": true,
