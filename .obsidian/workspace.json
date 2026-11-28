@@ -4,15 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8b533fe4964d0947",
+        "id": "dba40ca00437c5c5",
         "type": "tabs",
         "children": [
           {
-            "id": "acc5f656ee523709",
+            "id": "215c1926bd737279",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "graph",
               "state": {},
+              "pinned": true,
               "icon": "lucide-git-fork",
               "title": "关系图谱"
             }
@@ -181,12 +183,15 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false,
+      "realclaudian:Open Claudian": false
     }
   },
-  "active": "acc5f656ee523709",
+  "active": "3730fb676748592d",
   "lastOpenFiles": [
     "未命名.canvas",
+    "00_Home/HOME.md",
     "UPDATE_LOG.md",
     "99_Archive/OLD_VERSIONS/2026-11-28_First-Round/09_Sources/ASSET_CATALOG.md",
     "12_Sources/DEEPSEEK/DEEPSEEK_INTEGRATION_SUMMARY.md",
@@ -211,7 +216,6 @@
     "05_Projects/COMPLETED_PROJECTS/README.md",
     "05_Projects/PROJECT_RELATIONS.md",
     "05_Projects/PROJECT_INDEX.md",
-    "04_Technology/TOOLS/GODOT.md",
     "99_Archive/SUPERSEDED",
     "99_Archive/OUTDATED",
     "13_System/TEMPLATES",
