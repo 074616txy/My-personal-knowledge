@@ -257,6 +257,8 @@
   },
   "active": "591f2db591bff206",
   "lastOpenFiles": [
+    "03_Learning/Skybot-Agent/2026-11-29-会话记忆持久化.md",
+    "03_Learning/Skybot-Agent",
     "01_Myself/MY_VALUES.md",
     "01_Myself/MY_THINKING.md",
     "01_Myself/MY_STORIES.md",
@@ -285,14 +287,12 @@
     "13_System/METADATA_SCHEMA.md",
     "13_System/UPDATE_PROTOCOL.md",
     "13_System/SYSTEM_RULES.md",
-    "12_Sources/PENDING_VERIFICATION/PENDING_VERIFICATION.md",
     "99_Archive/SUPERSEDED",
     "99_Archive/OUTDATED",
     "13_System/TEMPLATES",
     "13_System",
     "12_Sources/PENDING_VERIFICATION",
     "12_Sources/DEEPSEEK",
-    "12_Sources/CODEX",
-    "12_Sources"
+    "12_Sources/CODEX"
   ]
 }
