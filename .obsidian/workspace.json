@@ -53,12 +53,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01_Myself/MY_WORLDVIEW.md",
+                "file": "03_Learning/LEARNING_OVERVIEW.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MY_WORLDVIEW"
+              "title": "LEARNING_OVERVIEW"
             }
           }
         ],
@@ -257,7 +257,14 @@
   },
   "active": "591f2db591bff206",
   "lastOpenFiles": [
+    "03_Learning/LEARNING_MILESTONES.md",
+    "03_Learning/LEARNING_HISTORY.md",
+    "03_Learning/CURRENT_LEARNING.md",
     "03_Learning/Skybot-Agent/2026-11-29-会话记忆持久化.md",
+    "09_Timeline/PROJECT_TIMELINE.md",
+    "09_Timeline/LIFE_TIMELINE.md",
+    "09_Timeline/LEARNING_TIMELINE.md",
+    "01_Myself/MY_WORLDVIEW.md",
     "03_Learning/Skybot-Agent",
     "01_Myself/MY_VALUES.md",
     "01_Myself/MY_THINKING.md",
@@ -280,13 +287,6 @@
     "00_Home/KNOWLEDGE_GRAPH.md",
     "12_Sources/CODEX/ASSET_CATALOG.md",
     "13_System/TEMPLATES/PERSONAL_EXPRESSION_TEMPLATE.md",
-    "13_System/TEMPLATES/LEARNING_TEMPLATE.md",
-    "13_System/TEMPLATES/TECHNOLOGY_TEMPLATE.md",
-    "13_System/TEMPLATES/PROJECT_TEMPLATE.md",
-    "13_System/MAINTENANCE_LOG.md",
-    "13_System/METADATA_SCHEMA.md",
-    "13_System/UPDATE_PROTOCOL.md",
-    "13_System/SYSTEM_RULES.md",
     "99_Archive/SUPERSEDED",
     "99_Archive/OUTDATED",
     "13_System/TEMPLATES",
