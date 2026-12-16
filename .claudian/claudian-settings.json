@@ -33,7 +33,13 @@
       "preferredReasoningByModel": {},
       "visibleModels": [],
       "wslDistroOverridesByHost": {},
-      "selectedModelsByHost": {}
+      "selectedModelsByHost": {
+        "device-377326c243025662ded8726d4500055a198b505347f2e908285cfcb23ee77ffc": {
+          "defaultModelId": null,
+          "models": [],
+          "refreshedAt": 1797394592929
+        }
+      }
     },
     "claude": {
       "installationMethodsByHost": {},

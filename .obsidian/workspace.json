@@ -295,7 +295,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 382.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -310,7 +310,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "3730fb676748592d",
+  "active": "9cfc85d1562afa6a",
   "lastOpenFiles": [
     "03_Learning/Skybot-Agent/_template.md",
     "03_Learning/Skybot-Agent/00_Skybot_Agent_Index.md",
